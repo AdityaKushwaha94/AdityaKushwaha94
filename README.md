@@ -32,7 +32,7 @@
   <a href="https://github.com/AdityaKushwaha94/AdityaKushwaha94/blob/main/Aditya_Kushwaha_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2E7D32?style=for-the-badge" alt="Resume" /></a>
   <a href="mailto:adityakuashwaha@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/aditya-kushwaha-521214254"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-zeta-two-lyaszzc3ea.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ak-portfolio-2025.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://leetcode.com/u/Aditya_kushwaha_/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://github.com/Adityakushwaha947"><img src="https://img.shields.io/badge/Work_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Work GitHub" /></a>
 </div>
